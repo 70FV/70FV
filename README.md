@@ -44,7 +44,3 @@
 </p>
 
 
-###
-
-
-![](https://komarev.com/ghpvc/?username=70FV&label=profile%20views&color=lightgrey&style=flat-square)
