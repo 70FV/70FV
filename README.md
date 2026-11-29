@@ -46,5 +46,5 @@
 
 ###
 
-![](https://komarev.com/ghpvc/?username=70FV&color=9370DB&style=social&label=profile+views)
+![](https://komarev.com/ghpvc/?username=70FV&label=profile%20views&color=white&style=flat-square)
 
