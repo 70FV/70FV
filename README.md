@@ -46,5 +46,5 @@
 
 ###
 
-![Profile views](https://img.shields.io/static/v1?label=profile%20views&message=70FV&labelColor=white&color=lightgrey&style=flat-square)
 
+![](https://komarev.com/ghpvc/?username=70FV&label=profile%20views&color=lightgrey&style=flat-square)
