@@ -53,8 +53,6 @@
 ###
 <p align="center">
    <img src="https://i.postimg.cc/8cFjB2Bq/Untitled96-20261202111233.png" width="150" />
-   
-
 <p align="center">
   <a href="https://colormytree.me/2026/01M8SRNDFJ09PNS89H095E3AYE">
     COLOR MY TREE
