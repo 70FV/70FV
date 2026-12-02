@@ -52,7 +52,9 @@
   </a>
 </p>
 
-Color my friends trees!
+<h6 align="center">
+  <sub>color my friends trees</sub>
+</h6>
 
 <p align="center">
   <a href="https://colormytree.me/2026/01M8VEE70S455ES0GV9323DNQ7">
