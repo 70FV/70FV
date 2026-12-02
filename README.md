@@ -3,7 +3,7 @@
   <a href="https://tofu.atabook.org">
     <img src="https://www.image2url.com/r2/default/images/1795112335100-70c50f1b-ef93-4890-a754-c344d234fe07.png" width="50" />
   </a>
-  ꕤ
+ <img src="https://i.postimg.cc/4yNCq0fS/IMG-1907.png" width="20" />
   <a href="https://70fv.straw.page">
     <img src="https://www.image2url.com/r2/default/images/1795112377823-74c7c150-29ab-437e-a780-cb3c525282dd.png" width="50" />
   </a>
