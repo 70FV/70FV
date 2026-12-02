@@ -81,5 +81,5 @@
 
 
 <h6 align="center">
-  <sub>art @naphanyakmp</sub>
+  <sub>art @nahpkmp</sub>
 </h6>
