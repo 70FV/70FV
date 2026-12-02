@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://cdn.imageurlgenerator.com/uploads/ff37a968-68bc-4d48-8cd3-82095833ff4c.gif" width="20" />
+  <img src="https://www.image2url.com/r2/default/gifs/1796242471579-61fb76d6-c4ea-4935-9752-b318f4c4406a.gif" width="20" />
   <a href="https://tofu.atabook.org">
     <img src="https://www.image2url.com/r2/default/images/1795112335100-70c50f1b-ef93-4890-a754-c344d234fe07.png" width="50" />
   </a>
