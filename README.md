@@ -43,9 +43,6 @@
   <img src="https://www.image2url.com/r2/default/images/1795111162051-9f4ed27b-3f48-4a19-a347-a051d9a368c3.png" width="70" />
 </p>
 
-<p align="center">
-  <img src="https://www.image2url.com/r2/default/images/1796240813414-ecd3f76a-0e0a-4730-9434-868153743e8d.webp" width="140" />
-
 
 ###
 <p align="center">
