@@ -81,5 +81,5 @@
 
 
 <p align="center">
-  <img src="https://www.image2url.com/r2/default/images/1796225902405-6a8bbdff-f5ea-4af4-8366-41eb66ba49db.png" />
+  <img src="https://www.image2url.com/r2/default/images/1796225902405-6a8bbdff-f5ea-4af4-8366-41eb66ba49db.png" width="40" />
 </p>
