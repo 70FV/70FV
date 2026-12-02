@@ -44,7 +44,7 @@
 </p>
 
 <p align="center">
-  <img src="https://www.image2url.com/r2/default/images/1796240813414-ecd3f76a-0e0a-4730-9434-868153743e8d.webp" width="150" />
+  <img src="https://www.image2url.com/r2/default/images/1796240813414-ecd3f76a-0e0a-4730-9434-868153743e8d.webp" width="145" />
 
 
 ###
