@@ -53,7 +53,7 @@
 </p>
 
 <h6 align="center">
-  <sub>color my friends trees</sub>
+  <sub>or color their ↓ trees instead</sub>
 </h6>
 
 <p align="center">
