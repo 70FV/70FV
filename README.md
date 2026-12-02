@@ -70,7 +70,7 @@
 
 <p align="center">
   <a href="https://colormytree.me/2026/01M8VEE70S455ES0GV9323DNQ7">
-    maspi<img src="https://www.image2url.com/r2/default/gifs/1796221911199-5adb9c28-8457-48f3-a335-8dcb77ff8a45.gif" width="20" style="vertical-align: middle;" />
+    maspi
   </a>
   &nbsp;
   <img src="https://www.image2url.com/r2/default/gifs/1796224117670-d9084aeb-4886-4937-9a5b-b7dd581819e6.gif" width="20" style="vertical-align: middle;" />
