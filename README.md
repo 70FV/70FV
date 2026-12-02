@@ -46,7 +46,7 @@
 
 ###
 <p align="center">
-   <img src="https://i.postimg.cc/8cFjB2Bq/Untitled96-20261202111233.png" width="120" />
+   <img src="https://i.postimg.cc/8cFjB2Bq/Untitled96-20261202111233.png" width="150" />
    
 
 <p align="center">
