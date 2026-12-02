@@ -69,7 +69,7 @@
         <a href="https://colormytree.me/2026/01M8VYTA5WSDDVWNGTJV0XVSYM">poketo</a>
       </td>
       <td align="center" valign="middle">
-        <img src="https://www.image2url.com/r2/default/images/1796225902405-6a8bbdff-f5ea-4af4-8366-41eb66ba49db.png" width="350">
+        <img src="https://www.image2url.com/r2/default/images/1796225902405-6a8bbdff-f5ea-4af4-8366-41eb66ba49db.png" width="280">
       </td>
     </tr>
   </table>
