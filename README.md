@@ -62,9 +62,7 @@
 
 
 <p align="center">
-  <a href="https://colormytree.me/2026/01M8VEE70S455ES0GV9323DNQ7" style="display: inline;">
-    maspi<img src="https://www.image2url.com/r2/default/gifs/1796221911199-5adb9c28-8457-48f3-a335-8dcb77ff8a45.gif" width="20" style="vertical-align: middle;" />
-  </a>
+  <a href="https://colormytree.me/2026/01M8VEE70S455ES0GV9323DNQ7" style="display: inline;"> maspi</a>
   &nbsp;ꕤ&nbsp;
   <a href="on the making">poketo</a>
 </p>
