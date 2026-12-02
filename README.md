@@ -53,7 +53,7 @@
 </p>
 
 <h6 align="center">
-  <sub>or color their ↓ trees instead</sub>
+  <sub>and their ↓ trees too</sub>
 </h6>
 
 <p align="center">
