@@ -7,7 +7,7 @@
   <a href="https://70fv.straw.page">
     <img src="https://www.image2url.com/r2/default/images/1795112377823-74c7c150-29ab-437e-a780-cb3c525282dd.png" width="50" />
   </a>
-  <img src="https://www.image2url.com/r2/default/gifs/1796241165042-f9cfe7b4-37e8-49dc-b9f2-69db17ba0847.gif" width="20" />
+  <img src="https://www.image2url.com/r2/default/gifs/1796242274020-be476091-a9ab-4298-be61-1767d53b5d3e.gif" width="20" />
 </p>
 
 
@@ -35,6 +35,8 @@
     <img src="https://readme-typing-svg.demolab.com?font=Lora&size=14&duration=4000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=I+know+you're+still+in+there.;I+know+you+are.;I+forgive+you%2C+Cas...;I+love+you." alt="Typing SVG" />
   </a>
 </p>
+
+  <img src="https://cdn.imageurlgenerator.com/uploads/ff37a968-68bc-4d48-8cd3-82095833ff4c.gif" width="20" />
 
 
 
