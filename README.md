@@ -51,7 +51,7 @@
 
 <p align="center">
   <a href="https://colormytree.me/2026/01M8SRNDFJ09PNS89H095E3AYE">
-    COLOR TOFU'S TREE
+    COLOR MY TREE
   </a>
 </p>
 
