@@ -7,7 +7,7 @@
   <a href="https://70fv.straw.page">
     <img src="https://www.image2url.com/r2/default/images/1795112377823-74c7c150-29ab-437e-a780-cb3c525282dd.png" width="50" />
   </a>
-  <img src="https://www.image2url.com/r2/default/images/1794986253632-9fa6ed45-2c81-49d8-92ff-ed77ed14d6dd.webp" width="20" />
+  <img src="https://www.image2url.com/r2/default/gifs/1796241165042-f9cfe7b4-37e8-49dc-b9f2-69db17ba0847.gif" width="20" />
 </p>
 
 
