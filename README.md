@@ -52,6 +52,9 @@
   </a>
 </p>
 
+###
+
+
 <h6 align="center">
   <sub>and their ↓ trees too</sub>
 </h6>
@@ -61,11 +64,8 @@
     maspi
     <img src="https://www.image2url.com/r2/default/gifs/1796221911199-5adb9c28-8457-48f3-a335-8dcb77ff8a45.gif" width="20" />
   </a>
-</p>
-
-<p align="center">
+  &nbsp;ꕤ&nbsp;
   <a href="on the making">
     poketo
   </a>
 </p>
-
