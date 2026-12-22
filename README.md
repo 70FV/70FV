@@ -72,7 +72,7 @@
         <img src="https://i.postimg.cc/8cFjB2Bq/Untitled96-20261202111233.png" width="150">
       </td>
       <td align="center" valign="middle" width="60%">
-        <img src="https://i.postimg.cc/vTf12Xz3/IMG-1919.jpg" width="280">
+        <img src="https://www.image2url.com/r2/default/images/1797956933303-1b2fbfcb-e6bc-492b-9acb-782a78bb9eee.jpeg" width="280">
       </td>
     </tr>
   </table>
